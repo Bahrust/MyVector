@@ -1,0 +1,10 @@
+^C:\!ALL\PROJECTS\C++\MYVECTOR\BUILD\CMAKEFILES\E13DE4F4977D3F3B1BCE7F6DDE4EF6CC\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/!All/Projects/C++/MyVector -BC:/!All/Projects/C++/MyVector/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/!All/Projects/C++/MyVector/build/MyVector.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate"
+		},
+		{
+			"file" : "C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/a477aa93a0bfbc44aab6ef27116381a9/googletest-populate.rule"
+		},
+		{
+			"file" : "C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/027a2fde5140659013f5e80720328f6b/googletest-populate-complete.rule"
+		},
+		{
+			"file" : "C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/6b0fc26b80a70a3b6e1d28a70b399a56/googletest-populate-build.rule"
+		},
+		{
+			"file" : "C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/6b0fc26b80a70a3b6e1d28a70b399a56/googletest-populate-configure.rule"
+		},
+		{
+			"file" : "C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/6b0fc26b80a70a3b6e1d28a70b399a56/googletest-populate-download.rule"
+		},
+		{
+			"file" : "C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/6b0fc26b80a70a3b6e1d28a70b399a56/googletest-populate-install.rule"
+		},
+		{
+			"file" : "C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/6b0fc26b80a70a3b6e1d28a70b399a56/googletest-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/6b0fc26b80a70a3b6e1d28a70b399a56/googletest-populate-patch.rule"
+		},
+		{
+			"file" : "C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/6b0fc26b80a70a3b6e1d28a70b399a56/googletest-populate-test.rule"
+		},
+		{
+			"file" : "C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/6b0fc26b80a70a3b6e1d28a70b399a56/googletest-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest-populate"
+		],
+		"name" : "googletest-populate"
+	}
+}

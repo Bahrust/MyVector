@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

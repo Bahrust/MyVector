@@ -1,0 +1,1704 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin64"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl\\Win64"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\msys64\\mingw64.exe"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kusti\\.dotnet\\tools"
+        - "C:\\Users\\kusti\\.cache\\lm-studio\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Версия MSBuild 17.9.5+33de0b227 для .NET Framework
+      Сборка начата 04.11.2025 16:24:33.
+      
+      Проект "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\4.1.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj" в узле 1 (целевые объекты по умолчанию).
+      PrepareForBuild:
+        Создание каталога "Debug\\".
+        Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+        Создание каталога "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Создание "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+        Обращение к "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\4.1.2\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Файл "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" удаляется.
+        Обращение к "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Сборка проекта "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\4.1.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj" завершена (целевые объекты по умолчанию).
+      
+      Сборка успешно завершена.
+          Предупреждений: 0
+          Ошибок: 0
+      
+      Прошло времени 00:00:01.13
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/!All/Projects/C++/MyVector/build/CMakeFiles/4.1.2/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/msys64/mingw64.exe/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/kusti/.dotnet/tools/"
+      - "C:/Users/kusti/.cache/lm-studio/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin64"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl\\Win64"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\msys64\\mingw64.exe"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kusti\\.dotnet\\tools"
+        - "C:\\Users\\kusti\\.cache\\lm-studio\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/msys64/mingw64.exe/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/kusti/.dotnet/tools/"
+      - "C:/Users/kusti/.cache/lm-studio/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/lld-link.com"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/lld-link.exe"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/lld-link"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/lld-link.com"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/lld-link.exe"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/lld-link"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/lld-link.com"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/lld-link.exe"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/lld-link"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/lld-link.com"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/lld-link.exe"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/lld-link.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/lld-link.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/lld-link"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/lld-link.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/lld-link.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/lld-link"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/msys64/mingw64.exe/lld-link.com"
+      - "C:/msys64/mingw64.exe/lld-link.exe"
+      - "C:/msys64/mingw64.exe/lld-link"
+      - "C:/msys64/ucrt64/bin/lld-link.com"
+      - "C:/msys64/ucrt64/bin/lld-link.exe"
+      - "C:/msys64/ucrt64/bin/lld-link"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/kusti/.dotnet/tools/lld-link.com"
+      - "C:/Users/kusti/.dotnet/tools/lld-link.exe"
+      - "C:/Users/kusti/.dotnet/tools/lld-link"
+      - "C:/Users/kusti/.cache/lm-studio/bin/lld-link.com"
+      - "C:/Users/kusti/.cache/lm-studio/bin/lld-link.exe"
+      - "C:/Users/kusti/.cache/lm-studio/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin64"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl\\Win64"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\msys64\\mingw64.exe"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kusti\\.dotnet\\tools"
+        - "C:\\Users\\kusti\\.cache\\lm-studio\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/msys64/mingw64.exe/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/kusti/.dotnet/tools/"
+      - "C:/Users/kusti/.cache/lm-studio/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin64"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl\\Win64"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\msys64\\mingw64.exe"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kusti\\.dotnet\\tools"
+        - "C:\\Users\\kusti\\.cache\\lm-studio\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/msys64/mingw64.exe/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/kusti/.dotnet/tools/"
+      - "C:/Users/kusti/.cache/lm-studio/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/mt"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/mt.com"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/mt.exe"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/mt"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/mt.com"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/mt.exe"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/mt"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/mt.com"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/mt.exe"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/mt"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/mt.com"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/mt.exe"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/mt.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/mt.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/mt"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/mt"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/mt"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/mt.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/mt.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/mt.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/mt.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/mt"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/mt.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/mt.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/mt"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/mt.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/mt.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/mt"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/msys64/mingw64.exe/mt.com"
+      - "C:/msys64/mingw64.exe/mt.exe"
+      - "C:/msys64/mingw64.exe/mt"
+      - "C:/msys64/ucrt64/bin/mt.com"
+      - "C:/msys64/ucrt64/bin/mt.exe"
+      - "C:/msys64/ucrt64/bin/mt"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/Users/kusti/.dotnet/tools/mt.com"
+      - "C:/Users/kusti/.dotnet/tools/mt.exe"
+      - "C:/Users/kusti/.dotnet/tools/mt"
+      - "C:/Users/kusti/.cache/lm-studio/bin/mt.com"
+      - "C:/Users/kusti/.cache/lm-studio/bin/mt.exe"
+      - "C:/Users/kusti/.cache/lm-studio/bin/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin64"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl\\Win64"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\msys64\\mingw64.exe"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kusti\\.dotnet\\tools"
+        - "C:\\Users\\kusti\\.cache\\lm-studio\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/msys64/mingw64.exe/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/kusti/.dotnet/tools/"
+      - "C:/Users/kusti/.cache/lm-studio/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin64"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl\\Win64"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\msys64\\mingw64.exe"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kusti\\.dotnet\\tools"
+        - "C:\\Users\\kusti\\.cache\\lm-studio\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake:574 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake:547 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC-CXX.cmake:6 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/msys64/mingw64.exe/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/kusti/.dotnet/tools/"
+      - "C:/Users/kusti/.cache/lm-studio/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/MyVectorTests/bin/"
+      - "C:/Program Files (x86)/MyVectorTests/sbin/"
+      - "C:/Program Files (x86)/MyVectorTests/"
+    searched_directories:
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/rc.com"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/rc.exe"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/rc"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/rc.com"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/rc.exe"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/rc"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/rc.com"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/rc.exe"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/rc"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/rc.com"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/rc.exe"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/rc.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/rc.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/rc"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/rc"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/rc"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/rc.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/rc.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/rc.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/rc.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/rc"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/rc.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/rc.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/rc"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/rc.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/rc.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/rc"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/msys64/mingw64.exe/rc.com"
+      - "C:/msys64/mingw64.exe/rc.exe"
+      - "C:/msys64/mingw64.exe/rc"
+      - "C:/msys64/ucrt64/bin/rc.com"
+      - "C:/msys64/ucrt64/bin/rc.exe"
+      - "C:/msys64/ucrt64/bin/rc"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/Users/kusti/.dotnet/tools/rc.com"
+      - "C:/Users/kusti/.dotnet/tools/rc.exe"
+      - "C:/Users/kusti/.dotnet/tools/rc"
+      - "C:/Users/kusti/.cache/lm-studio/bin/rc.com"
+      - "C:/Users/kusti/.cache/lm-studio/bin/rc.exe"
+      - "C:/Users/kusti/.cache/lm-studio/bin/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files (x86)/MyVectorTests/bin/rc.com"
+      - "C:/Program Files (x86)/MyVectorTests/bin/rc.exe"
+      - "C:/Program Files (x86)/MyVectorTests/bin/rc"
+      - "C:/Program Files (x86)/MyVectorTests/sbin/rc.com"
+      - "C:/Program Files (x86)/MyVectorTests/sbin/rc.exe"
+      - "C:/Program Files (x86)/MyVectorTests/sbin/rc"
+      - "C:/Program Files (x86)/MyVectorTests/rc.com"
+      - "C:/Program Files (x86)/MyVectorTests/rc.exe"
+      - "C:/Program Files (x86)/MyVectorTests/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin64"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl\\Win64"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\msys64\\mingw64.exe"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kusti\\.dotnet\\tools"
+        - "C:\\Users\\kusti\\.cache\\lm-studio\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/MyVectorTests"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/MyVectorTests"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-lu4b8a"
+      binary: "C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-lu4b8a"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-lu4b8a'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_58101.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Версия MSBuild 17.9.5+33de0b227 для .NET Framework
+        Сборка начата 04.11.2025 16:24:34.
+        
+        Проект "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lu4b8a\\cmTC_58101.vcxproj" в узле 1 (целевые объекты по умолчанию).
+        PrepareForBuild:
+          Создание каталога "cmTC_58101.dir\\Debug\\".
+          Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+          Создание каталога "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lu4b8a\\Debug\\".
+          Создание каталога "cmTC_58101.dir\\Debug\\cmTC_58101.tlog\\".
+        InitializeBuildStatus:
+          Создание "cmTC_58101.dir\\Debug\\cmTC_58101.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+          Обращение к "cmTC_58101.dir\\Debug\\cmTC_58101.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_58101.dir\\Debug\\\\" /Fd"cmTC_58101.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          Оптимизирующий компилятор Microsoft (R) C/C++ версии 19.39.33522 для x64
+          (C) Корпорация Майкрософт (Microsoft Corporation).  Все права защищены.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_58101.dir\\Debug\\\\" /Fd"cmTC_58101.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lu4b8a\\Debug\\cmTC_58101.exe" /INCREMENTAL /ILK:"cmTC_58101.dir\\Debug\\cmTC_58101.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-lu4b8a/Debug/cmTC_58101.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-lu4b8a/Debug/cmTC_58101.lib" /MACHINE:X64  /machine:x64 cmTC_58101.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_58101.vcxproj -> C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lu4b8a\\Debug\\cmTC_58101.exe
+        FinalizeBuildStatus:
+          Файл "cmTC_58101.dir\\Debug\\cmTC_58101.tlog\\unsuccessfulbuild" удаляется.
+          Обращение к "cmTC_58101.dir\\Debug\\cmTC_58101.tlog\\cmTC_58101.lastbuildstate".
+        Сборка проекта "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lu4b8a\\cmTC_58101.vcxproj" завершена (целевые объекты по умолчанию).
+        
+        Сборка успешно завершена.
+            Предупреждений: 0
+            Ошибок: 0
+        
+        Прошло времени 00:00:00.70
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.39.33522.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin64"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl\\Win64"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\msys64\\mingw64.exe"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kusti\\.dotnet\\tools"
+        - "C:\\Users\\kusti\\.cache\\lm-studio\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/MyVectorTests"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/MyVectorTests"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Версия MSBuild 17.9.5+33de0b227 для .NET Framework
+      Сборка начата 04.11.2025 16:24:41.
+      
+      Проект "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\4.1.2\\CompilerIdC\\CompilerIdC.vcxproj" в узле 1 (целевые объекты по умолчанию).
+      PrepareForBuild:
+        Создание каталога "Debug\\".
+        Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+        Создание каталога "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Создание "Debug\\CompilerIdC.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+        Обращение к "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\4.1.2\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Файл "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" удаляется.
+        Обращение к "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Сборка проекта "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\4.1.2\\CompilerIdC\\CompilerIdC.vcxproj" завершена (целевые объекты по умолчанию).
+      
+      Сборка успешно завершена.
+          Предупреждений: 0
+          Ошибок: 0
+      
+      Прошло времени 00:00:00.73
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/!All/Projects/C++/MyVector/build/CMakeFiles/4.1.2/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/msys64/mingw64.exe/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/kusti/.dotnet/tools/"
+      - "C:/Users/kusti/.cache/lm-studio/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/MyVectorTests/bin/"
+      - "C:/Program Files (x86)/MyVectorTests/sbin/"
+      - "C:/Program Files (x86)/MyVectorTests/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/lld-link.com"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/lld-link.exe"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin/lld-link"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/lld-link.com"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/lld-link.exe"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/lld-link"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/lld-link.com"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/lld-link.exe"
+      - "C:/Program Files (x86)/Embarcadero/Studio/17.0/bin64/lld-link"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/lld-link.com"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/lld-link.exe"
+      - "C:/Users/Public/Documents/Embarcadero/Studio/17.0/Bpl/Win64/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/lld-link.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/lld-link.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/Scripts/lld-link"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/lld-link.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/lld-link.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Python313/lld-link"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/kusti/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/msys64/mingw64.exe/lld-link.com"
+      - "C:/msys64/mingw64.exe/lld-link.exe"
+      - "C:/msys64/mingw64.exe/lld-link"
+      - "C:/msys64/ucrt64/bin/lld-link.com"
+      - "C:/msys64/ucrt64/bin/lld-link.exe"
+      - "C:/msys64/ucrt64/bin/lld-link"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/kusti/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/kusti/.dotnet/tools/lld-link.com"
+      - "C:/Users/kusti/.dotnet/tools/lld-link.exe"
+      - "C:/Users/kusti/.dotnet/tools/lld-link"
+      - "C:/Users/kusti/.cache/lm-studio/bin/lld-link.com"
+      - "C:/Users/kusti/.cache/lm-studio/bin/lld-link.exe"
+      - "C:/Users/kusti/.cache/lm-studio/bin/lld-link"
+      - "C:/Program Files/bin/lld-link.com"
+      - "C:/Program Files/bin/lld-link.exe"
+      - "C:/Program Files/bin/lld-link"
+      - "C:/Program Files/sbin/lld-link.com"
+      - "C:/Program Files/sbin/lld-link.exe"
+      - "C:/Program Files/sbin/lld-link"
+      - "C:/Program Files/lld-link.com"
+      - "C:/Program Files/lld-link.exe"
+      - "C:/Program Files/lld-link"
+      - "C:/Program Files (x86)/bin/lld-link.com"
+      - "C:/Program Files (x86)/bin/lld-link.exe"
+      - "C:/Program Files (x86)/bin/lld-link"
+      - "C:/Program Files (x86)/sbin/lld-link.com"
+      - "C:/Program Files (x86)/sbin/lld-link.exe"
+      - "C:/Program Files (x86)/sbin/lld-link"
+      - "C:/Program Files (x86)/lld-link.com"
+      - "C:/Program Files (x86)/lld-link.exe"
+      - "C:/Program Files (x86)/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files/CMake/sbin/lld-link.com"
+      - "C:/Program Files/CMake/sbin/lld-link.exe"
+      - "C:/Program Files/CMake/sbin/lld-link"
+      - "C:/Program Files/CMake/lld-link.com"
+      - "C:/Program Files/CMake/lld-link.exe"
+      - "C:/Program Files/CMake/lld-link"
+      - "C:/Program Files (x86)/MyVectorTests/bin/lld-link.com"
+      - "C:/Program Files (x86)/MyVectorTests/bin/lld-link.exe"
+      - "C:/Program Files (x86)/MyVectorTests/bin/lld-link"
+      - "C:/Program Files (x86)/MyVectorTests/sbin/lld-link.com"
+      - "C:/Program Files (x86)/MyVectorTests/sbin/lld-link.exe"
+      - "C:/Program Files (x86)/MyVectorTests/sbin/lld-link"
+      - "C:/Program Files (x86)/MyVectorTests/lld-link.com"
+      - "C:/Program Files (x86)/MyVectorTests/lld-link.exe"
+      - "C:/Program Files (x86)/MyVectorTests/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl"
+        - "C:\\Program Files (x86)\\Embarcadero\\Studio\\17.0\\bin64"
+        - "C:\\Users\\Public\\Documents\\Embarcadero\\Studio\\17.0\\Bpl\\Win64"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\msys64\\mingw64.exe"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\kusti\\.dotnet\\tools"
+        - "C:\\Users\\kusti\\.cache\\lm-studio\\bin"
+        - "C:\\Users\\kusti\\AppData\\Local\\Microsoft\\WindowsApps"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/MyVectorTests"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/MyVectorTests"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-kf4mnw"
+      binary: "C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-kf4mnw"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-kf4mnw'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c0efc.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Версия MSBuild 17.9.5+33de0b227 для .NET Framework
+        Сборка начата 04.11.2025 16:24:42.
+        
+        Проект "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kf4mnw\\cmTC_c0efc.vcxproj" в узле 1 (целевые объекты по умолчанию).
+        PrepareForBuild:
+          Создание каталога "cmTC_c0efc.dir\\Debug\\".
+          Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+          Создание каталога "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kf4mnw\\Debug\\".
+          Создание каталога "cmTC_c0efc.dir\\Debug\\cmTC_c0efc.tlog\\".
+        InitializeBuildStatus:
+          Создание "cmTC_c0efc.dir\\Debug\\cmTC_c0efc.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+          Обращение к "cmTC_c0efc.dir\\Debug\\cmTC_c0efc.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_c0efc.dir\\Debug\\\\" /Fd"cmTC_c0efc.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          Оптимизирующий компилятор Microsoft (R) C/C++ версии 19.39.33522 для x64
+          (C) Корпорация Майкрософт (Microsoft Corporation).  Все права защищены.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_c0efc.dir\\Debug\\\\" /Fd"cmTC_c0efc.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kf4mnw\\Debug\\cmTC_c0efc.exe" /INCREMENTAL /ILK:"cmTC_c0efc.dir\\Debug\\cmTC_c0efc.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-kf4mnw/Debug/cmTC_c0efc.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-kf4mnw/Debug/cmTC_c0efc.lib" /MACHINE:X64  /machine:x64 cmTC_c0efc.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_c0efc.vcxproj -> C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kf4mnw\\Debug\\cmTC_c0efc.exe
+        FinalizeBuildStatus:
+          Файл "cmTC_c0efc.dir\\Debug\\cmTC_c0efc.tlog\\unsuccessfulbuild" удаляется.
+          Обращение к "cmTC_c0efc.dir\\Debug\\cmTC_c0efc.tlog\\cmTC_c0efc.lastbuildstate".
+        Сборка проекта "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kf4mnw\\cmTC_c0efc.vcxproj" завершена (целевые объекты по умолчанию).
+        
+        Сборка успешно завершена.
+            Предупреждений: 0
+            Ошибок: 0
+        
+        Прошло времени 00:00:00.65
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.39.33519/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.39.33522.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:97 (check_c_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:66 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:83 (config_compiler_and_linker)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-rhk6m8"
+      binary: "C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-rhk6m8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-rhk6m8'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_65809.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Версия MSBuild 17.9.5+33de0b227 для .NET Framework
+        Сборка начата 04.11.2025 16:24:42.
+        
+        Проект "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhk6m8\\cmTC_65809.vcxproj" в узле 1 (целевые объекты по умолчанию).
+        PrepareForBuild:
+          Создание каталога "cmTC_65809.dir\\Debug\\".
+          Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+          Создание каталога "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhk6m8\\Debug\\".
+          Создание каталога "cmTC_65809.dir\\Debug\\cmTC_65809.tlog\\".
+        InitializeBuildStatus:
+          Создание "cmTC_65809.dir\\Debug\\cmTC_65809.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+          Обращение к "cmTC_65809.dir\\Debug\\cmTC_65809.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_65809.dir\\Debug\\\\" /Fd"cmTC_65809.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhk6m8\\src.c"
+          Оптимизирующий компилятор Microsoft (R) C/C++ версии 19.39.33522 для x64
+          (C) Корпорация Майкрософт (Microsoft Corporation).  Все права защищены.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_65809.dir\\Debug\\\\" /Fd"cmTC_65809.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhk6m8\\src.c"
+          src.c
+        C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhk6m8\\src.c(1,10): error C1083: Не удается открыть файл включение: pthread.h: No such file or directory, [C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhk6m8\\cmTC_65809.vcxproj]
+        Сборка проекта "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhk6m8\\cmTC_65809.vcxproj" завершена (целевые объекты по умолчанию) с ошибкой.
+        
+        Ошибка сборки.
+        
+        "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhk6m8\\cmTC_65809.vcxproj" (целевой объект по умолчанию) (1) ->
+        (Целевой объект ClCompile) -> 
+          C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhk6m8\\src.c(1,10): error C1083: Не удается открыть файл включение: pthread.h: No such file or directory, [C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhk6m8\\cmTC_65809.vcxproj]
+        
+            Предупреждений: 0
+            Ошибок: 1
+        
+        Прошло времени 00:00:00.41
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:112 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:175 (_threads_check_lib)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:66 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:83 (config_compiler_and_linker)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-al8pn7"
+      binary: "C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-al8pn7"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-al8pn7'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d8fa4.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Версия MSBuild 17.9.5+33de0b227 для .NET Framework
+        Сборка начата 04.11.2025 16:24:43.
+        
+        Проект "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-al8pn7\\cmTC_d8fa4.vcxproj" в узле 1 (целевые объекты по умолчанию).
+        PrepareForBuild:
+          Создание каталога "cmTC_d8fa4.dir\\Debug\\".
+          Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+          Создание каталога "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-al8pn7\\Debug\\".
+          Создание каталога "cmTC_d8fa4.dir\\Debug\\cmTC_d8fa4.tlog\\".
+        InitializeBuildStatus:
+          Создание "cmTC_d8fa4.dir\\Debug\\cmTC_d8fa4.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+          Обращение к "cmTC_d8fa4.dir\\Debug\\cmTC_d8fa4.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_d8fa4.dir\\Debug\\\\" /Fd"cmTC_d8fa4.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-al8pn7\\CheckFunctionExists.c"
+          Оптимизирующий компилятор Microsoft (R) C/C++ версии 19.39.33522 для x64
+          (C) Корпорация Майкрософт (Microsoft Corporation).  Все права защищены.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_d8fa4.dir\\Debug\\\\" /Fd"cmTC_d8fa4.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-al8pn7\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-al8pn7\\Debug\\cmTC_d8fa4.exe" /INCREMENTAL /ILK:"cmTC_d8fa4.dir\\Debug\\cmTC_d8fa4.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-al8pn7/Debug/cmTC_d8fa4.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-al8pn7/Debug/cmTC_d8fa4.lib" /MACHINE:X64  /machine:x64 cmTC_d8fa4.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: не удается открыть файл "pthreads.lib" [C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-al8pn7\\cmTC_d8fa4.vcxproj]
+        Сборка проекта "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-al8pn7\\cmTC_d8fa4.vcxproj" завершена (целевые объекты по умолчанию) с ошибкой.
+        
+        Ошибка сборки.
+        
+        "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-al8pn7\\cmTC_d8fa4.vcxproj" (целевой объект по умолчанию) (1) ->
+        (Целевой объект Link) -> 
+          LINK : fatal error LNK1104: не удается открыть файл "pthreads.lib" [C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-al8pn7\\cmTC_d8fa4.vcxproj]
+        
+            Предупреждений: 0
+            Ошибок: 1
+        
+        Прошло времени 00:00:00.49
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:112 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:176 (_threads_check_lib)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:66 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:83 (config_compiler_and_linker)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-g83tuq"
+      binary: "C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-g83tuq"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-g83tuq'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_208c1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Версия MSBuild 17.9.5+33de0b227 для .NET Framework
+        Сборка начата 04.11.2025 16:24:44.
+        
+        Проект "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g83tuq\\cmTC_208c1.vcxproj" в узле 1 (целевые объекты по умолчанию).
+        PrepareForBuild:
+          Создание каталога "cmTC_208c1.dir\\Debug\\".
+          Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+          Создание каталога "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g83tuq\\Debug\\".
+          Создание каталога "cmTC_208c1.dir\\Debug\\cmTC_208c1.tlog\\".
+        InitializeBuildStatus:
+          Создание "cmTC_208c1.dir\\Debug\\cmTC_208c1.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+          Обращение к "cmTC_208c1.dir\\Debug\\cmTC_208c1.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_208c1.dir\\Debug\\\\" /Fd"cmTC_208c1.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g83tuq\\CheckFunctionExists.c"
+          Оптимизирующий компилятор Microsoft (R) C/C++ версии 19.39.33522 для x64
+          (C) Корпорация Майкрософт (Microsoft Corporation).  Все права защищены.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_208c1.dir\\Debug\\\\" /Fd"cmTC_208c1.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g83tuq\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g83tuq\\Debug\\cmTC_208c1.exe" /INCREMENTAL /ILK:"cmTC_208c1.dir\\Debug\\cmTC_208c1.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-g83tuq/Debug/cmTC_208c1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/!All/Projects/C++/MyVector/build/CMakeFiles/CMakeScratch/TryCompile-g83tuq/Debug/cmTC_208c1.lib" /MACHINE:X64  /machine:x64 cmTC_208c1.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: не удается открыть файл "pthread.lib" [C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g83tuq\\cmTC_208c1.vcxproj]
+        Сборка проекта "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g83tuq\\cmTC_208c1.vcxproj" завершена (целевые объекты по умолчанию) с ошибкой.
+        
+        Ошибка сборки.
+        
+        "C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g83tuq\\cmTC_208c1.vcxproj" (целевой объект по умолчанию) (1) ->
+        (Целевой объект Link) -> 
+          LINK : fatal error LNK1104: не удается открыть файл "pthread.lib" [C:\\!All\\Projects\\C++\\MyVector\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g83tuq\\cmTC_208c1.vcxproj]
+        
+            Предупреждений: 0
+            Ошибок: 1
+        
+        Прошло времени 00:00:00.51
+        
+      exitCode: 1
+...

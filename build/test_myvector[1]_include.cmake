@@ -1,0 +1,5 @@
+if(EXISTS "C:/!All/Projects/C++/MyVector/build/test_myvector[1]_tests.cmake")
+  include("C:/!All/Projects/C++/MyVector/build/test_myvector[1]_tests.cmake")
+else()
+  add_test(test_myvector_NOT_BUILT test_myvector_NOT_BUILT)
+endif()

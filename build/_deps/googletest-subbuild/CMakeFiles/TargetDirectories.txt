@@ -1,0 +1,3 @@
+C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/ALL_BUILD.dir
+C:/!All/Projects/C++/MyVector/build/_deps/googletest-subbuild/CMakeFiles/ZERO_CHECK.dir

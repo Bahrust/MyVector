@@ -1,0 +1,975 @@
+Start testing: Nov 04 17:13 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/36 Testing: MyVectorTest.DefaultConstructor
+1/36 Test: MyVectorTest.DefaultConstructor
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.DefaultConstructor" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.DefaultConstructor" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.DefaultConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.DefaultConstructor
+[       OK ] MyVectorTest.DefaultConstructor (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.DefaultConstructor" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.DefaultConstructor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/36 Testing: MyVectorTest.SizeConstructor
+2/36 Test: MyVectorTest.SizeConstructor
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.SizeConstructor" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.SizeConstructor" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.SizeConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.SizeConstructor
+[       OK ] MyVectorTest.SizeConstructor (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.SizeConstructor" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.SizeConstructor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/36 Testing: MyVectorTest.SizeValueConstructor
+3/36 Test: MyVectorTest.SizeValueConstructor
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.SizeValueConstructor" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.SizeValueConstructor" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.SizeValueConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.SizeValueConstructor
+[       OK ] MyVectorTest.SizeValueConstructor (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.SizeValueConstructor" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.SizeValueConstructor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/36 Testing: MyVectorTest.InitializerListConstructor
+4/36 Test: MyVectorTest.InitializerListConstructor
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.InitializerListConstructor" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.InitializerListConstructor" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.InitializerListConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.InitializerListConstructor
+[       OK ] MyVectorTest.InitializerListConstructor (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.InitializerListConstructor" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.InitializerListConstructor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/36 Testing: MyVectorTest.CopyConstructor
+5/36 Test: MyVectorTest.CopyConstructor
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.CopyConstructor" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.CopyConstructor" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.CopyConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.CopyConstructor
+[       OK ] MyVectorTest.CopyConstructor (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.CopyConstructor" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.CopyConstructor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/36 Testing: MyVectorTest.MoveConstructor
+6/36 Test: MyVectorTest.MoveConstructor
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.MoveConstructor" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.MoveConstructor" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.MoveConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.MoveConstructor
+[       OK ] MyVectorTest.MoveConstructor (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.MoveConstructor" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.MoveConstructor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/36 Testing: MyVectorTest.CopyAssignment
+7/36 Test: MyVectorTest.CopyAssignment
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.CopyAssignment" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.CopyAssignment" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.CopyAssignment
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.CopyAssignment
+[       OK ] MyVectorTest.CopyAssignment (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.CopyAssignment" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.CopyAssignment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/36 Testing: MyVectorTest.MoveAssignment
+8/36 Test: MyVectorTest.MoveAssignment
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.MoveAssignment" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.MoveAssignment" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.MoveAssignment
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.MoveAssignment
+[       OK ] MyVectorTest.MoveAssignment (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.MoveAssignment" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.MoveAssignment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/36 Testing: MyVectorTest.AtAndOperator
+9/36 Test: MyVectorTest.AtAndOperator
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.AtAndOperator" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.AtAndOperator" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.AtAndOperator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.AtAndOperator
+[       OK ] MyVectorTest.AtAndOperator (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.AtAndOperator" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.AtAndOperator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/36 Testing: MyVectorTest.FrontBackData
+10/36 Test: MyVectorTest.FrontBackData
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.FrontBackData" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.FrontBackData" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.FrontBackData
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.FrontBackData
+[       OK ] MyVectorTest.FrontBackData (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.FrontBackData" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.FrontBackData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/36 Testing: MyVectorTest.PushBackAndPopBack
+11/36 Test: MyVectorTest.PushBackAndPopBack
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.PushBackAndPopBack" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.PushBackAndPopBack" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.PushBackAndPopBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.PushBackAndPopBack
+[       OK ] MyVectorTest.PushBackAndPopBack (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.PushBackAndPopBack" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.PushBackAndPopBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/36 Testing: MyVectorTest.ClearAndResize
+12/36 Test: MyVectorTest.ClearAndResize
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.ClearAndResize" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.ClearAndResize" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.ClearAndResize
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.ClearAndResize
+[       OK ] MyVectorTest.ClearAndResize (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.ClearAndResize" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.ClearAndResize" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/36 Testing: MyVectorTest.ReserveAndShrinkToFit
+13/36 Test: MyVectorTest.ReserveAndShrinkToFit
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.ReserveAndShrinkToFit" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.ReserveAndShrinkToFit" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.ReserveAndShrinkToFit
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.ReserveAndShrinkToFit
+[       OK ] MyVectorTest.ReserveAndShrinkToFit (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.ReserveAndShrinkToFit" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.ReserveAndShrinkToFit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/36 Testing: MyVectorTest.Insert
+14/36 Test: MyVectorTest.Insert
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.Insert" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.Insert" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.Insert
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.Insert
+[       OK ] MyVectorTest.Insert (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.Insert" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.Insert" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/36 Testing: MyVectorTest.EmplaceAndEmplaceBack
+15/36 Test: MyVectorTest.EmplaceAndEmplaceBack
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.EmplaceAndEmplaceBack" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.EmplaceAndEmplaceBack" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.EmplaceAndEmplaceBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.EmplaceAndEmplaceBack
+[       OK ] MyVectorTest.EmplaceAndEmplaceBack (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.EmplaceAndEmplaceBack" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.EmplaceAndEmplaceBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/36 Testing: MyVectorTest.SwapVectors
+16/36 Test: MyVectorTest.SwapVectors
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.SwapVectors" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.SwapVectors" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.SwapVectors
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.SwapVectors
+[       OK ] MyVectorTest.SwapVectors (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.SwapVectors" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.SwapVectors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/36 Testing: MyVectorTest.ComparisonOperators
+17/36 Test: MyVectorTest.ComparisonOperators
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.ComparisonOperators" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.ComparisonOperators" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.ComparisonOperators
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.ComparisonOperators
+[       OK ] MyVectorTest.ComparisonOperators (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.ComparisonOperators" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.ComparisonOperators" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/36 Testing: MyVectorTest.IteratorRangeFor
+18/36 Test: MyVectorTest.IteratorRangeFor
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.IteratorRangeFor" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.IteratorRangeFor" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.IteratorRangeFor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.IteratorRangeFor
+[       OK ] MyVectorTest.IteratorRangeFor (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.IteratorRangeFor" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.IteratorRangeFor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/36 Testing: MyVectorTest.ReverseIterator
+19/36 Test: MyVectorTest.ReverseIterator
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.ReverseIterator" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.ReverseIterator" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.ReverseIterator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.ReverseIterator
+[       OK ] MyVectorTest.ReverseIterator (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.ReverseIterator" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.ReverseIterator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/36 Testing: MyVectorTest.LargePushBack
+20/36 Test: MyVectorTest.LargePushBack
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.LargePushBack" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.LargePushBack" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.LargePushBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.LargePushBack
+[       OK ] MyVectorTest.LargePushBack (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.LargePushBack" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.LargePushBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/36 Testing: MyVectorTest.ResizeBeyondCapacity
+21/36 Test: MyVectorTest.ResizeBeyondCapacity
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorTest.ResizeBeyondCapacity" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorTest.ResizeBeyondCapacity" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorTest.ResizeBeyondCapacity
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorTest
+[ RUN      ] MyVectorTest.ResizeBeyondCapacity
+[       OK ] MyVectorTest.ResizeBeyondCapacity (0 ms)
+[----------] 1 test from MyVectorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorTest.ResizeBeyondCapacity" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorTest.ResizeBeyondCapacity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/36 Testing: MyVectorAdvancedTest.AtThrowsOutOfRange
+22/36 Test: MyVectorAdvancedTest.AtThrowsOutOfRange
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.AtThrowsOutOfRange" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.AtThrowsOutOfRange" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.AtThrowsOutOfRange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.AtThrowsOutOfRange
+[       OK ] MyVectorAdvancedTest.AtThrowsOutOfRange (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.AtThrowsOutOfRange" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.AtThrowsOutOfRange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/36 Testing: MyVectorAdvancedTest.ReserveBeyondMaxSizeThrows
+23/36 Test: MyVectorAdvancedTest.ReserveBeyondMaxSizeThrows
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.ReserveBeyondMaxSizeThrows" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.ReserveBeyondMaxSizeThrows" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.ReserveBeyondMaxSizeThrows
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.ReserveBeyondMaxSizeThrows
+[       OK ] MyVectorAdvancedTest.ReserveBeyondMaxSizeThrows (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.ReserveBeyondMaxSizeThrows" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.ReserveBeyondMaxSizeThrows" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/36 Testing: MyVectorAdvancedTest.MoveEmptyVector
+24/36 Test: MyVectorAdvancedTest.MoveEmptyVector
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.MoveEmptyVector" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.MoveEmptyVector" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.MoveEmptyVector
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.MoveEmptyVector
+[       OK ] MyVectorAdvancedTest.MoveEmptyVector (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.MoveEmptyVector" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.MoveEmptyVector" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/36 Testing: MyVectorAdvancedTest.MoveAssignmentSelf
+25/36 Test: MyVectorAdvancedTest.MoveAssignmentSelf
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.MoveAssignmentSelf" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.MoveAssignmentSelf" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.MoveAssignmentSelf
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.MoveAssignmentSelf
+[       OK ] MyVectorAdvancedTest.MoveAssignmentSelf (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.MoveAssignmentSelf" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.MoveAssignmentSelf" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/36 Testing: MyVectorAdvancedTest.LargePushBack
+26/36 Test: MyVectorAdvancedTest.LargePushBack
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.LargePushBack" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.LargePushBack" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.LargePushBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.LargePushBack
+[       OK ] MyVectorAdvancedTest.LargePushBack (6 ms)
+[----------] 1 test from MyVectorAdvancedTest (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (6 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.LargePushBack" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.LargePushBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/36 Testing: MyVectorAdvancedTest.InsertEmplaceMiddle
+27/36 Test: MyVectorAdvancedTest.InsertEmplaceMiddle
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.InsertEmplaceMiddle" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.InsertEmplaceMiddle" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.InsertEmplaceMiddle
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.InsertEmplaceMiddle
+[       OK ] MyVectorAdvancedTest.InsertEmplaceMiddle (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.InsertEmplaceMiddle" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.InsertEmplaceMiddle" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/36 Testing: MyVectorAdvancedTest.ClearAndResizeLarge
+28/36 Test: MyVectorAdvancedTest.ClearAndResizeLarge
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.ClearAndResizeLarge" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.ClearAndResizeLarge" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.ClearAndResizeLarge
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.ClearAndResizeLarge
+[       OK ] MyVectorAdvancedTest.ClearAndResizeLarge (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.ClearAndResizeLarge" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.ClearAndResizeLarge" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/36 Testing: MyVectorAdvancedTest.ShrinkToFitReducesCapacity
+29/36 Test: MyVectorAdvancedTest.ShrinkToFitReducesCapacity
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.ShrinkToFitReducesCapacity" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.ShrinkToFitReducesCapacity" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.ShrinkToFitReducesCapacity
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.ShrinkToFitReducesCapacity
+[       OK ] MyVectorAdvancedTest.ShrinkToFitReducesCapacity (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.ShrinkToFitReducesCapacity" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.ShrinkToFitReducesCapacity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/36 Testing: MyVectorAdvancedTest.ComparisonDifferentLengths
+30/36 Test: MyVectorAdvancedTest.ComparisonDifferentLengths
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.ComparisonDifferentLengths" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.ComparisonDifferentLengths" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.ComparisonDifferentLengths
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.ComparisonDifferentLengths
+[       OK ] MyVectorAdvancedTest.ComparisonDifferentLengths (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.ComparisonDifferentLengths" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.ComparisonDifferentLengths" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/36 Testing: MyVectorAdvancedTest.GetAllocatorWorks
+31/36 Test: MyVectorAdvancedTest.GetAllocatorWorks
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.GetAllocatorWorks" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.GetAllocatorWorks" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.GetAllocatorWorks
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.GetAllocatorWorks
+[       OK ] MyVectorAdvancedTest.GetAllocatorWorks (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.GetAllocatorWorks" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.GetAllocatorWorks" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/36 Testing: MyVectorAdvancedTest.IteratorRangeFor
+32/36 Test: MyVectorAdvancedTest.IteratorRangeFor
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.IteratorRangeFor" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.IteratorRangeFor" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.IteratorRangeFor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.IteratorRangeFor
+[       OK ] MyVectorAdvancedTest.IteratorRangeFor (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.IteratorRangeFor" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.IteratorRangeFor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/36 Testing: MyVectorAdvancedTest.ReverseIterator
+33/36 Test: MyVectorAdvancedTest.ReverseIterator
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.ReverseIterator" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.ReverseIterator" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.ReverseIterator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.ReverseIterator
+[       OK ] MyVectorAdvancedTest.ReverseIterator (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.ReverseIterator" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.ReverseIterator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/36 Testing: MyVectorAdvancedTest.PopBackEmptyVectorDoesNothing
+34/36 Test: MyVectorAdvancedTest.PopBackEmptyVectorDoesNothing
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.PopBackEmptyVectorDoesNothing" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.PopBackEmptyVectorDoesNothing" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.PopBackEmptyVectorDoesNothing
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.PopBackEmptyVectorDoesNothing
+[       OK ] MyVectorAdvancedTest.PopBackEmptyVectorDoesNothing (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.PopBackEmptyVectorDoesNothing" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.PopBackEmptyVectorDoesNothing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/36 Testing: MyVectorAdvancedTest.PushPopResizeCycles
+35/36 Test: MyVectorAdvancedTest.PushPopResizeCycles
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.PushPopResizeCycles" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.PushPopResizeCycles" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.PushPopResizeCycles
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.PushPopResizeCycles
+[       OK ] MyVectorAdvancedTest.PushPopResizeCycles (0 ms)
+[----------] 1 test from MyVectorAdvancedTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.PushPopResizeCycles" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.PushPopResizeCycles" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/36 Testing: MyVectorAdvancedTest.EmplaceBackStress
+36/36 Test: MyVectorAdvancedTest.EmplaceBackStress
+Command: "C:/!All/Projects/C++/MyVector/build/Debug/my_tests.exe" "--gtest_filter=MyVectorAdvancedTest.EmplaceBackStress" "--gtest_also_run_disabled_tests"
+Directory: C:/!All/Projects/C++/MyVector/build
+"MyVectorAdvancedTest.EmplaceBackStress" start time: Nov 04 17:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\!All\Projects\C++\MyVector\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = MyVectorAdvancedTest.EmplaceBackStress
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyVectorAdvancedTest
+[ RUN      ] MyVectorAdvancedTest.EmplaceBackStress
+[       OK ] MyVectorAdvancedTest.EmplaceBackStress (111 ms)
+[----------] 1 test from MyVectorAdvancedTest (111 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (111 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Passed.
+"MyVectorAdvancedTest.EmplaceBackStress" end time: Nov 04 17:13 RTZ 2 (çèìà)
+"MyVectorAdvancedTest.EmplaceBackStress" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 04 17:13 RTZ 2 (çèìà)
